@@ -1,4 +1,4 @@
-# 🧠 General Knowledge Quiz
+#  General Knowledge Quiz
 
 A beginner-friendly Python project that asks three General Knowledge questions, checks the answers using if-else statements, and displays the final score.
 
